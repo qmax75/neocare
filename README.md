@@ -64,6 +64,7 @@ NeoCare funciona como un repositorio permanente de consulta científica neonatal
 - Centro de consulta: `centro-cientifico.html`.
 - Boletines: `boletin-neonatal-01.html`, `boletin-neonatal-02.html`.
 - Resúmenes individuales: `resumenes/`; cada página tiene URL canónica, metadatos Open Graph/Twitter, lectura técnica, explicación accesible para familias, limitaciones y enlace a la fuente original.
+- Nueva síntesis de la edición del 1/12/2026: `resumenes/ecocardiografia-funcional-shock-neonatal-2026.html` (ensayo aleatorizado unicéntrico sobre ecocardiografía funcional en shock neonatal).
 - Compartir: WhatsApp, Facebook, Web Share API y copia de la URL canónica. El menú nativo puede ofrecer Instagram si está disponible; el sitio no intenta publicar automáticamente en esa red.
 - Navegación: el banner global enlaza al centro científico desde portada, herramientas, boletines y resúmenes.
 
