@@ -73,16 +73,18 @@
 <body>
   <a class="skip-link" href="#main">Saltar al contenido</a>
   <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="index.html" aria-label="NeoCare, inicio">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 48 48" fill="none"><path d="M24 5.5c-10.2 0-18.5 8.3-18.5 18.5S13.8 42.5 24 42.5 42.5 34.2 42.5 24 34.2 5.5 24 5.5Z" stroke="currentColor" stroke-width="2.2"/><path d="M24 13v22M13 24h22" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><circle cx="24" cy="24" r="4.5" fill="#20B6AE"/></svg>
-        </span>
-        <span class="brand-copy"><strong>NeoCare</strong><small>NEONATAL DIGITAL HEALTH</small></span>
-      </a>
-      <a class="header-cta" href="index.html#herramientas">← Volver al catálogo</a>
-    </div>
-  </header>
+  <div class="container header-inner">
+    <a class="brand" href="index.html#inicio" aria-label="NeoCare, inicio">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M24 4.5c-10.8 0-19.5 8.7-19.5 19.5S13.2 43.5 24 43.5 43.5 34.8 43.5 24 34.8 4.5 24 4.5Z" stroke="currentColor" stroke-width="2"/><path d="M24 13v22M13 24h22" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="24" cy="24" r="4" fill="#20d1c3"/></svg></span>
+      <span class="brand-copy"><strong>Neo<span>Care</span></strong><small>NEONATAL DIGITAL HEALTH</small></span>
+    </a>
+    <button class="mobile-menu-button" id="mobileMenuButton" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+      <a href="index.html#inicio">Inicio</a><a href="index.html#categorias">Categorías</a><a href="index.html#herramientas">Herramientas</a><a href="index.html#recursos">Recursos</a><a href="centro-cientifico.html">Centro científico</a><a href="index.html#proyecto">Acerca de</a>
+    </nav>
+    <a class="header-favorites" href="index.html#herramientas">☆ <span>Mis favoritos</span></a>
+  </div>
+</header>
   <nav class="breadcrumbs" aria-label="Ruta de navegación"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><a href="index.html#herramientas">Herramientas</a><span aria-hidden="true">/</span><a href="index.html#recursos">Recursos</a><span aria-hidden="true">/</span><a href="index.html#boletin">Publicaciones</a><span aria-hidden="true">/</span><span aria-current="page">Calculadoras de infusiones</span></nav>
 
 
@@ -202,5 +204,5 @@
     openDrug("adrenalina");
   })();
   </script>
-</body>
+<script>(()=>{const b=document.getElementById('mobileMenuButton'),n=document.getElementById('mainNav');if(!b||!n)return;b.addEventListener('click',()=>{const open=n.classList.toggle('is-open');b.setAttribute('aria-expanded',String(open));b.setAttribute('aria-label',open?'Cerrar menú':'Abrir menú')});n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{n.classList.remove('is-open');b.setAttribute('aria-expanded','false')}));document.addEventListener('keydown',e=>{if(e.key==='Escape'){n.classList.remove('is-open');b.setAttribute('aria-expanded','false')}})})();</script></body>
 </html>

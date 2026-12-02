@@ -55,3 +55,23 @@ El sitio es estático. Para incorporar una herramienta nueva, agregá su ficha e
 ## Identidad visual e imágenes
 
 La interfaz utiliza ilustraciones SVG propias y livianas para representar el cuidado neonatal, las herramientas clínicas, la nutrición parenteral y la monitorización. Los recursos se encuentran en `assets/` y se reutilizan en la portada, las tarjetas destacadas, los recursos científicos y los encabezados de las aplicaciones. Se priorizan gráficos vectoriales para mantener nitidez en pantallas de alta densidad y tiempos de carga reducidos.
+
+
+## Centro científico y actualización editorial
+
+NeoCare funciona como un repositorio permanente de consulta científica neonatal, además de publicar boletines quincenales.
+
+- Centro de consulta: `centro-cientifico.html`.
+- Boletines: `boletin-neonatal-01.html`, `boletin-neonatal-02.html`.
+- Resúmenes individuales: `resumenes/`; cada página tiene URL canónica, metadatos Open Graph/Twitter, lectura técnica, explicación accesible para familias, limitaciones y enlace a la fuente original.
+- Nueva síntesis de la edición del 1/12/2026: `resumenes/ecocardiografia-funcional-shock-neonatal-2026.html` (ensayo aleatorizado unicéntrico sobre ecocardiografía funcional en shock neonatal).
+- Compartir: WhatsApp, Facebook, Web Share API y copia de la URL canónica. El menú nativo puede ofrecer Instagram si está disponible; el sitio no intenta publicar automáticamente en esa red.
+- Navegación: el banner global enlaza al centro científico desde portada, herramientas, boletines y resúmenes.
+
+### Criterios editoriales
+
+Se registra el tipo de evidencia (guía, ensayo, cohorte, revisión o estudio exploratorio), población, diseño, desenlaces, limitaciones, sesgos y aplicabilidad. Las asociaciones no se presentan como causalidad y los resultados preliminares no se transforman en recomendaciones clínicas. El contenido es educativo y no reemplaza guías vigentes, protocolos institucionales ni juicio profesional.
+
+### Flujo de publicación
+
+Las nuevas ediciones se preparan en una rama separada y se proponen mediante Pull Request contra `main`. No se publica directamente en `main`; las interpretaciones clínicas y las páginas nuevas requieren revisión humana antes de su aprobación.
