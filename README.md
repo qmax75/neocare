@@ -75,3 +75,17 @@ Se registra el tipo de evidencia (guía, ensayo, cohorte, revisión o estudio ex
 ### Flujo de publicación
 
 Las nuevas ediciones se preparan en una rama separada y se proponen mediante Pull Request contra `main`. No se publica directamente en `main`; las interpretaciones clínicas y las páginas nuevas requieren revisión humana antes de su aprobación.
+
+
+## Centro científico neonatal
+
+NeoCare mantiene un repositorio permanente de investigación, revisiones, protocolos y guías neonatales. Las ediciones quincenales organizan las novedades, mientras que cada resumen conserva una URL individual con metadatos canónicos, lectura crítica, explicación accesible para familias y enlaces a la fuente original.
+
+- Centro científico: https://qmax75.github.io/neocare/centro-cientifico.html
+- Boletín N.º 03 (16 de diciembre de 2026): https://qmax75.github.io/neocare/boletin-neonatal-03.html
+- Boletín N.º 02 (2 de diciembre de 2026): https://qmax75.github.io/neocare/boletin-neonatal-02.html
+- Boletín N.º 01: https://qmax75.github.io/neocare/boletin-neonatal-01.html
+
+Las páginas individuales incluyen enlaces funcionales para WhatsApp, Facebook, compartir mediante el menú nativo del dispositivo y copiar la URL canónica. Instagram no se publica automáticamente desde el sitio: depende de las opciones de compartir disponibles en cada dispositivo.
+
+**Seguridad editorial:** el contenido es educativo, no es consejo clínico individual ni guía de tratamiento. No reemplaza protocolos locales, guías vigentes ni juicio profesional. Las publicaciones requieren revisión clínica humana antes de cualquier cambio asistencial.
